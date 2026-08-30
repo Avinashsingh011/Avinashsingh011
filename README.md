@@ -1,4 +1,5 @@
 # Hi, I'm Avinash Kumar 👋
+<img width="1536" height="1024" alt="git profile" src="https://github.com/user-attachments/assets/7736d472-1242-440b-b006-8648c235840c" />
 
 ### IT Infrastructure | Cloud | DevOps | Microsoft 365 | Python | Generative AI
 
