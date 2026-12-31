@@ -1,0 +1,11 @@
+test_alive_without_dependency (test_app.TestReadiness.test_alive_without_dependency) ... ok
+test_readiness_blocks (test_app.TestReadiness.test_readiness_blocks) ... ok
+test_readiness_recovers (test_app.TestReadiness.test_readiness_recovers) ... ok
+test_transaction_fails_until_ready (test_app.TestReadiness.test_transaction_fails_until_ready) ... ok
+test_transaction_payload (test_app.TestReadiness.test_transaction_payload) ... ok
+test_unknown_route (test_app.TestReadiness.test_unknown_route) ... ok
+
+----------------------------------------------------------------------
+Ran 6 tests in 0.001s
+
+OK
