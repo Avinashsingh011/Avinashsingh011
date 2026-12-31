@@ -1,0 +1,10 @@
+# Example only: CodeBuild project setup and build minutes may cost money.
+version: 0.2
+phases:
+  build:
+    commands:
+      - python3 -m unittest discover -s tests -v
+      - python3 run_lab.py
+artifacts:
+  files:
+    - evidence/service.jsonl
