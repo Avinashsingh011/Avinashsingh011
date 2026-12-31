@@ -31,6 +31,10 @@ These are selected independent projects and hands-on demonstrations. They are no
 
 - [AVITECHNO AWS DevOps Mastery](./learning/aws-devops/README.md) — original AI-assisted labs with reproducible tests and evidence; Day 01 covers a local CI/CD readiness and release gate. Exercises are synthetic, not production deployments.
 
+### IT asset management learning lab
+
+- [Returned ≠ Ready — ITAM Readiness Gate](./learning/itam-readiness/README.md) — a local Python decision gate with eight checks, synthetic inventory and six verified assertions. No real device changes or cloud dependencies.
+
 ### Python utilities
 
 Explore the individual utilities:
