@@ -1,0 +1,5 @@
+asset_id,register_status,wipe,os,battery,charger,endpoint,patch,validation,signoff
+LAB-101,Returned,yes,yes,yes,yes,yes,yes,yes,yes
+LAB-102,Returned,no,yes,yes,no,yes,yes,no,no
+LAB-103,Returned,yes,yes,no,yes,yes,no,yes,no
+LAB-104,Returned,yes,yes,yes,yes,yes,yes,yes,no
