@@ -1,0 +1,11 @@
+Local-only service: http://127.0.0.1:46003
+{"path": "/health", "status_code": 200, "latency_ms": 2.38}
+{"path": "/health", "status_code": 200, "latency_ms": 0.83}
+{"path": "/ready", "status_code": 503, "latency_ms": 0.69}
+{"path": "/transaction", "status_code": 503, "latency_ms": 0.23}
+{"path": "/health", "status_code": 200, "latency_ms": 0.25}
+{"path": "/ready", "status_code": 503, "latency_ms": 0.24}
+{"path": "/transaction", "status_code": 503, "latency_ms": 0.4}
+{"path": "/health", "status_code": 200, "latency_ms": 0.15}
+{"path": "/ready", "status_code": 200, "latency_ms": 0.21}
+{"path": "/transaction", "status_code": 200, "latency_ms": 0.16}
