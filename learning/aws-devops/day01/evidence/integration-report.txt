@@ -1,0 +1,8 @@
+BEFORE recovery
+{"attempt": 1, "health": 200, "ready": 503, "transaction": 503, "release": "BLOCK"}
+{"attempt": 2, "health": 200, "ready": 503, "transaction": 503, "release": "BLOCK"}
+Exit code: 1; expected 1
+AFTER recovery
+{"attempt": 1, "health": 200, "ready": 200, "transaction": 200, "release": "ALLOW"}
+Exit code: 0; expected 0
+PASS: unhealthy release blocked, recovered transaction released.
