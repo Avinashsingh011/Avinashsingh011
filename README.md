@@ -27,6 +27,10 @@ These are selected independent projects and hands-on demonstrations. They are no
 | [Avinash-LAB](https://github.com/Avinashsingh011/Avinash-LAB) | Interactive Linux practice platform with isolated Ubuntu containers and guided exercises for a trusted LAN | Docker, Python, WebSocket |
 | [AVITECHNO Cloud Launchpad](https://github.com/Avinashsingh011/avitechno-cloud-launchpad) | Guided cloud deployment lab, containerized Nginx and cost-aware troubleshooting | Google Cloud, Ubuntu, Docker, Nginx |
 
+### AWS DevOps learning journal
+
+- [AVITECHNO AWS DevOps Mastery](./learning/aws-devops/README.md) — original AI-assisted labs with reproducible tests and evidence; Day 01 covers a local CI/CD readiness and release gate. Exercises are synthetic, not production deployments.
+
 ### Python utilities
 
 Explore the individual utilities:
