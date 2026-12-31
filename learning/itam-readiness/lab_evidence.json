@@ -1,0 +1,74 @@
+{
+  "initial": [
+    {
+      "asset": "LAB-101",
+      "outcome": "READY",
+      "missing": []
+    },
+    {
+      "asset": "LAB-102",
+      "outcome": "HOLD",
+      "missing": [
+        "wipe",
+        "charger",
+        "validation",
+        "signoff"
+      ]
+    },
+    {
+      "asset": "LAB-103",
+      "outcome": "HOLD",
+      "missing": [
+        "battery",
+        "patch",
+        "signoff"
+      ]
+    },
+    {
+      "asset": "LAB-104",
+      "outcome": "HOLD",
+      "missing": [
+        "signoff"
+      ]
+    }
+  ],
+  "initial_summary": {
+    "ready": 1,
+    "hold": 3
+  },
+  "after": [
+    {
+      "asset": "LAB-101",
+      "outcome": "READY",
+      "missing": []
+    },
+    {
+      "asset": "LAB-102",
+      "outcome": "READY",
+      "missing": []
+    },
+    {
+      "asset": "LAB-103",
+      "outcome": "HOLD",
+      "missing": [
+        "battery",
+        "patch",
+        "signoff"
+      ]
+    },
+    {
+      "asset": "LAB-104",
+      "outcome": "HOLD",
+      "missing": [
+        "signoff"
+      ]
+    }
+  ],
+  "after_summary": {
+    "ready": 2,
+    "hold": 2
+  },
+  "duplicate_test": "Duplicate asset ID rejected",
+  "blank_test": "Blank evidence -> HOLD",
+  "tests": "6/6 assertions passed"
+}
