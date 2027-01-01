@@ -1,0 +1,19 @@
+# Independent local re-test — 2027-01-01 UTC
+# Synthetic loopback service; no cloud or learner completion claim.
+# Bash syntax and Python compilation passed.
+health=200
+2027-01-01T12:51:56Z attempt=1 curl_exit=0 http=503
+2027-01-01T12:51:57Z attempt=2 curl_exit=0 http=503
+2027-01-01T12:51:58Z attempt=3 curl_exit=0 http=503
+exit=1
+2027-01-01T12:51:58Z attempt=1 curl_exit=0 http=200
+exit=0
+2027-01-01T12:51:58Z attempt=1 curl_exit=0 http=503
+2027-01-01T12:52:00Z attempt=2 curl_exit=0 http=503
+2027-01-01T12:52:01Z attempt=3 curl_exit=0 http=503
+exit=1
+2027-01-01T12:52:01Z attempt=1 curl_exit=7 http=000
+2027-01-01T12:52:02Z attempt=2 curl_exit=7 http=000
+2027-01-01T12:52:03Z attempt=3 curl_exit=7 http=000
+exit=1
+PASS: syntax, health, failed gate, recovery, rollback, stopped listener
