@@ -13,6 +13,13 @@ A local Python API simulates a dependency outage. Liveness stays HTTP 200 while 
 - [Integration evidence](day01/evidence/integration-report.txt) — exit 1 blocks unhealthy release; exit 0 allows recovered transaction.
 - [CodeBuild buildspec example](day01/buildspec.yml) — example only; no remote build was run. Cloud resources can incur charges.
 
+## Day 02 — Linux, Bash, logs and networking
+
+Practice Linux troubleshooting using a loopback service and bounded Bash/curl probes. Distinguish HTTP 503 with successful transport from TCP connection refusal (HTTP 000/curl exit 7). Restore and roll back a synthetic dependency while recording UTC evidence.
+
+- [Run the lab](day02/README.md), [Python service](day02/service.py), [Bash probe](day02/probe.sh).
+- [Independent local re-test evidence](day02/evidence.txt): syntax, health, failed gate, recovery, rollback and stopped listener checks passed. No cloud calls or learner completion claim.
+
 ## Learning roadmap
 Linux/Bash/Python, Git and CI/CD, IAM/VPC, ECS/Fargate, RDS/Aurora, S3/Lambda, CloudFormation/CDK, Ansible, CloudWatch/Datadog, security, incident response, controlled changes and rollback. Add a new verified exercise when ready; never present simulation as production.
 
