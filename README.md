@@ -20,6 +20,7 @@ These are selected independent projects and hands-on demonstrations. They are no
 
 | Project | What it demonstrates | Stack |
 | --- | --- | --- |
+| [AVITECHNO NetOps-360](./projects/avitechno-netops-360/README.md) | Local network diagnostics, sanitized monitoring/traffic/speed evidence, 16-tool reference mapping and simulated troubleshooting; 15 verified tests | Python, SQLite, HTML/CSS/JS |
 | [AVITECHNO Enterprise AIOps & MLOps CI](https://github.com/Avinashsingh011/AVITECHNO-AI-MLOps-CI) | Synthetic infrastructure incident-risk modelling, runbook retrieval, model versioning and a local dashboard | Python, FastAPI, SQLite, Docker, ML |
 | [Python IT Automation & GenAI Mini Projects](https://github.com/Avinashsingh011/Avinash-Python-GenAI-Mini-Projects) | IT diagnostics, log analysis, REST API/JSON processing and a CLI AI assistant | Python, APIs, JSON, CSV |
 | [AVITECHNO AI Studio](https://github.com/Avinashsingh011/avitechno-ai-studio) | Branded Python web workspace with prompt building and optional AI-provider integrations | Python, WSGI, HTML/CSS/JS, Nginx |
