@@ -1,0 +1,3 @@
+Static DOM ID and uniqueness checks for console and showcase: PASS.
+Node syntax verification of both JavaScript scripts: PASS.
+Optional Playwright real-browser smoke run: BLOCKED, no Chromium binary in build environment (/usr/bin/chromium wrapper's binary absent). Visual/browser interaction not verified. Test script retained; run with working Chromium.

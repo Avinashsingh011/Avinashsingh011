@@ -1,0 +1,20 @@
+test_actual_local_socket (test_netops.TestNetOps.test_actual_local_socket) ... ok
+test_all_four_labs (test_netops.TestNetOps.test_all_four_labs) ... ok
+test_approved_addresses (test_netops.TestNetOps.test_approved_addresses) ... ok
+test_catalog_all_16 (test_netops.TestNetOps.test_catalog_all_16) ... ok
+test_check_allowlist (test_netops.TestNetOps.test_check_allowlist) ... ok
+test_check_consent (test_netops.TestNetOps.test_check_consent) ... ok
+test_check_no_external_dns (test_netops.TestNetOps.test_check_no_external_dns) ... ok
+test_csv (test_netops.TestNetOps.test_csv) ... ok
+test_every_evidence_source (test_netops.TestNetOps.test_every_evidence_source) ... ok
+test_http_entrypoint (test_netops.TestNetOps.test_http_entrypoint) ... ok
+test_iperf_native (test_netops.TestNetOps.test_iperf_native) ... ok
+test_lab_no_import (test_netops.TestNetOps.test_lab_no_import) ... ok
+test_no_unknown_or_payload_fields (test_netops.TestNetOps.test_no_unknown_or_payload_fields) ... ok
+test_real_resolver (test_netops.TestNetOps.test_real_resolver) ... ok
+test_store (test_netops.TestNetOps.test_store) ... ok
+
+----------------------------------------------------------------------
+Ran 15 tests in 0.623s
+
+OK

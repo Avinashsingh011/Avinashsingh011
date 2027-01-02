@@ -1,0 +1,3 @@
+target,metric,value,unit,status
+fictional-router,CPU,42,percent,OK
+fictional-router,interface errors,7,count,WARN
