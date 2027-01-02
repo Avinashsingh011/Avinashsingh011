@@ -20,6 +20,13 @@ Practice Linux troubleshooting using a loopback service and bounded Bash/curl pr
 - [Run the lab](day02/README.md), [Python service](day02/service.py), [Bash probe](day02/probe.sh).
 - [Independent local re-test evidence](day02/evidence.txt): syntax, health, failed gate, recovery, rollback and stopped listener checks passed. No cloud calls or learner completion claim.
 
+## Day 03 — Python structured logs and operational release gates
+
+Validate JSONL data, normalize UTC timestamps and evaluate a deterministic release gate with HTTP 5xx rate, nearest-rank p95 and a minimum sample count. In the reproducible synthetic run, healthy passed (0% 5xx / 280 ms p95); degraded blocked (10% / 900 ms); malformed input failed closed. Instructor re-test and learner-provided Windows unit-test output both show 8/8 passing tests. Other exercises remain practice tasks.
+
+- [Lab instructions and evidence](day03/README.md), [Python gate](day03/ops_gate.py), [fixture generator](day03/generate_logs.py), [unit tests](day03/test_ops_gate.py).
+- No AWS account, paid resources, production logs or live deployment.
+
 ## Learning roadmap
 Linux/Bash/Python, Git and CI/CD, IAM/VPC, ECS/Fargate, RDS/Aurora, S3/Lambda, CloudFormation/CDK, Ansible, CloudWatch/Datadog, security, incident response, controlled changes and rollback. Add a new verified exercise when ready; never present simulation as production.
 
